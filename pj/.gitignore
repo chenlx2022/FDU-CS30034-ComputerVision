@@ -1,0 +1,30 @@
+__pycache__/
+*.py[cod]
+.venv/
+data/
+manifests/
+runs/
+outputs/
+*.pt
+*.pth
+evaluation/.deps/
+evaluation/.runtime/
+evaluation/logs/
+evaluation/results/
+evaluation/smoke/
+
+# Local machine inventory and private work notes.
+/python_environments_*.json
+/python_scan_*.log
+/python_scan_*.txt
+/docs/AI完成任务/
+/docs/本机Python环境盘点_*.md
+
+# Superseded working notes; the maintained design and references are under docs/ and papers/.
+/docs/基础模型与创新方向建议_*.md
+/docs/相关论文检索_*.md
+/docs/论文关联分析_*.md
+
+# Third-party full texts are linked from the bibliography.
+/papers/*.pdf
+/papers/verification.json

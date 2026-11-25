@@ -1,0 +1,8 @@
+# Checkpoint provenance uses the bytes of the checked-out source and config.
+sr/*.py text eol=lf
+configs/*.json text eol=lf
+evaluation/prepare_refinement.py text eol=lf
+
+# Preserve the original byte stream of published evaluation records.
+evaluation/reported/**/*.csv -text
+evaluation/reported/**/*.json -text

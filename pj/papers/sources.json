@@ -1,0 +1,59 @@
+[
+  {
+    "key": "RealSR / LP-KPN",
+    "filename": "2019_RealSR_LP-KPN.pdf",
+    "title": "Toward Real-World Single Image Super-Resolution: A New Benchmark and a New Model",
+    "landing_url": "https://arxiv.org/abs/1904.00523",
+    "publication_url": "https://openaccess.thecvf.com/content_ICCV_2019/html/Cai_Toward_Real-World_Single_Image_Super-Resolution_A_New_Benchmark_and_a_ICCV_2019_paper.html",
+    "pdf_url": "https://csjcai.github.io/papers/RealSR.pdf"
+  },
+  {
+    "key": "EDSR",
+    "filename": "2017_EDSR.pdf",
+    "title": "Enhanced Deep Residual Networks for Single Image Super-Resolution",
+    "landing_url": "https://arxiv.org/abs/1707.02921",
+    "pdf_url": "https://arxiv.org/pdf/1707.02921"
+  },
+  {
+    "key": "CDC",
+    "filename": "2020_CDC.pdf",
+    "title": "Component Divide-and-Conquer for Real-World Image Super-Resolution",
+    "landing_url": "https://arxiv.org/abs/2008.01928",
+    "pdf_url": "https://arxiv.org/pdf/2008.01928"
+  },
+  {
+    "key": "OR-Net",
+    "filename": "2021_OR-Net.pdf",
+    "title": "Learning Omni-frequency Region-adaptive Representations for Real Image Super-Resolution",
+    "landing_url": "https://arxiv.org/abs/2012.06131",
+    "pdf_url": "https://arxiv.org/pdf/2012.06131v2"
+  },
+  {
+    "key": "Mimicked Alignment",
+    "filename": "2024_Mimicked_Alignment.pdf",
+    "title": "Enhanced Super-Resolution Training via Mimicked Alignment for Real-World Scenes",
+    "landing_url": "https://arxiv.org/abs/2410.05410",
+    "pdf_url": "https://arxiv.org/pdf/2410.05410v1"
+  },
+  {
+    "key": "SwinIR",
+    "filename": "2021_SwinIR.pdf",
+    "title": "SwinIR: Image Restoration Using Swin Transformer",
+    "landing_url": "https://arxiv.org/abs/2108.10257",
+    "pdf_url": "https://arxiv.org/pdf/2108.10257"
+  },
+  {
+    "key": "Real-ESRGAN",
+    "filename": "2021_Real-ESRGAN.pdf",
+    "title": "Real-ESRGAN: Training Real-World Blind Super-Resolution with Pure Synthetic Data",
+    "landing_url": "https://arxiv.org/abs/2107.10833",
+    "pdf_url": "https://arxiv.org/pdf/2107.10833"
+  },
+  {
+    "key": "SKNet",
+    "filename": "2019_SKNet.pdf",
+    "title": "Selective Kernel Networks",
+    "landing_url": "https://arxiv.org/abs/1903.06586v2",
+    "pdf_url": "https://arxiv.org/pdf/1903.06586v2"
+  }
+]

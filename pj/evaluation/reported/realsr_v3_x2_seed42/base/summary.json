@@ -1,0 +1,72 @@
+{
+  "status": "measured",
+  "method": "base",
+  "split": "test",
+  "image_count": 100,
+  "psnr_rgb_db": 31.842828762526693,
+  "ssim_rgb": 0.8994005596780118,
+  "mean_forward_ms": 99.23440966716346,
+  "parameters": 1369859,
+  "manifest_sha256": "8b7c845ba3f1dec100978bffe704d0c0a516d056356234d8f32708c7c08e1321",
+  "protocol": {
+    "border": 0,
+    "data_range": 1.0,
+    "ssim_win_size": 11,
+    "ssim_sigma": 1.5,
+    "color": "RGB",
+    "prediction_clipping": [
+      0.0,
+      1.0
+    ],
+    "quantize_before_metrics": false,
+    "psnr": "10*log10(1/MSE), with MSE averaged over H,W,RGB",
+    "ssim": "Gaussian, K1=0.01,K2=0.03,population covariance, mean of RGB channel SSIM",
+    "aggregation": "unweighted arithmetic mean of per-image scores",
+    "bicubic": "torch.interpolate(scale_factor=2,mode=bicubic,align_corners=False,antialias=False)"
+  },
+  "environment": {
+    "python": "3.13.2",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "packages": {
+      "torch": "2.11.0+cu128",
+      "numpy": "2.3.3",
+      "Pillow": "11.3.0",
+      "scikit-image": "0.26.0",
+      "matplotlib": "3.10.8"
+    },
+    "device": "cuda",
+    "device_name": "NVIDIA GeForce RTX 4070 Ti SUPER",
+    "cuda_runtime": "12.8",
+    "source_sha256": "8475bf87073fd4b086e11d875865ae0a5e4de353dada42d7636da68b5262b21f"
+  },
+  "seed": 42,
+  "checkpoint_step": 20000,
+  "checkpoint_sha256": "cb359a79239ff3aecf67f00563cd6831681638c17953201b53661f6ab191ad04",
+  "training_source_sha256": "8475bf87073fd4b086e11d875865ae0a5e4de353dada42d7636da68b5262b21f",
+  "training_policy": {
+    "patch_size": 64,
+    "batch_size": 8,
+    "max_steps": 20000,
+    "learning_rate": 0.0001,
+    "min_learning_rate": 1e-06,
+    "validate_every": 1000,
+    "log_every": 100,
+    "num_workers": 0
+  },
+  "model_config": {
+    "n_blocks": 16,
+    "n_feats": 64,
+    "bottleneck": 16,
+    "fusion_after": [
+      8,
+      16
+    ],
+    "scale": 2
+  },
+  "timing": {
+    "warmup_per_image": 1,
+    "repeats_per_image": 3,
+    "scope": "full-image forward only; excludes transfers, clipping, metrics and saving",
+    "input_sizes": "per_image.csv; variable size, not an equal-resolution latency benchmark"
+  }
+}
